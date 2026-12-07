@@ -1,0 +1,4 @@
+import VerifiedExConv.ExpandThenConvoluteOperator
+import VerifiedExConv.LinearTimeInPlaceAccumulator
+import VerifiedExConv.SilentVOLECorrelationStretch
+import VerifiedExConv.ExConvSoundnessExtractor
